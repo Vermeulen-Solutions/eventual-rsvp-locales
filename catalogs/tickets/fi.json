@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Jos haluat myydä lippuja, aseta tapahtuman kenttä, jonka vaihtoehdot ovat ”Rsvp” ja ”Tickets”, arvoon ”Tickets” ja tallenna tapahtuma. Maksutonta ilmoittautumista (RSVP) ja lippuja ei voi käyttää samassa tapahtumassa.",
   "admin.nothingSaved": "Mitään ei tallennettu",
   "admin.currencyInvalid": "”{text}” ei ole valuuttakoodi (käytä kolmea kirjainta, esimerkiksi EUR tai CHF).",
+  "admin.notWholeNumber": "Anna kenttään ”{field}” kokonaisluku (annoit {value}).",
   "admin.invoiceNeedsText": "Laskulla maksaminen edellyttää maksuohjeita (pankkitiedot ja käytettävä viite).",
   "admin.cardEnabledLabel": "Verkkomaksu (kortti, TWINT ja muut Stripe-maksutavat)",
   "admin.cardEnabledDescription": "Poista käytöstä, jos haluat tarjota tähän tapahtumaan vain laskulla maksamisen.",

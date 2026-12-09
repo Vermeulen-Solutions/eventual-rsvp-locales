@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Om tickets te verkopen, zet u het veld van het evenement met de keuzes “Rsvp” en “Tickets” op “Tickets” en slaat u het evenement op. Gratis aanmelden (RSVP) en tickets kunnen niet voor hetzelfde evenement worden gebruikt.",
   "admin.nothingSaved": "Er is niets opgeslagen",
   "admin.currencyInvalid": "\"{text}\" is geen valutacode (gebruik drie letters, bijvoorbeeld CHF of EUR).",
+  "admin.notWholeNumber": "Vul bij \"{field}\" een geheel getal in (ingevuld: {value}).",
   "admin.invoiceNeedsText": "Betalen per factuur vraagt om betaalinstructies (bankgegevens en de te gebruiken referentie).",
   "admin.cardEnabledLabel": "Online betalen (kaart, TWINT en andere Stripe-betaalmethoden)",
   "admin.cardEnabledDescription": "Zet dit uit om voor dit evenement alleen betalen op factuur aan te bieden.",

@@ -142,6 +142,8 @@
   "admin.saveFirst": "احفظ الفعالية أولًا، ثم اضبط تسجيلاتها هنا.",
   "admin.panelSaved": "حُفظت إعدادات التسجيل.",
   "admin.panelNotSaved": "لم يُحفظ شيء: أصلح الأسئلة أولًا.",
+  "admin.notSaved": "لم يُحفظ شيء",
+  "admin.wholeNumberNeeded": "يجب أن تكون قيمة «{field}» عددًا صحيحًا (0، 1، 2 …)، وليس {value}.",
   "admin.questionsNeedFixing": "الأسئلة تحتاج إلى إصلاح",
   "admin.ticketedTitle": "هذه الفعالية تبيع تذاكر",
   "admin.ticketedBody": "التسجيل المجاني متوقف لهذه الفعالية: تُدار من لوحة Tickets، وتظهر المشتريات في Tickets → Orders.",

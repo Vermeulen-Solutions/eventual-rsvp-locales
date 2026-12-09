@@ -142,6 +142,8 @@
   "admin.saveFirst": "Gem først arrangementet, og opret derefter dets tilmeldinger her.",
   "admin.panelSaved": "Tilmeldingsindstillinger gemt.",
   "admin.panelNotSaved": "Intet blev gemt: ret først spørgsmålene.",
+  "admin.notSaved": "Intet blev gemt",
+  "admin.wholeNumberNeeded": "\"{field}\" skal være et helt tal (0, 1, 2 …), ikke {value}.",
   "admin.questionsNeedFixing": "Spørgsmålene skal rettes",
   "admin.ticketedTitle": "Dette arrangement sælger billetter",
   "admin.ticketedBody": "Gratis tilmelding er slået fra for dette arrangement: det styres i Tickets-panelet, og køb vises under Tickets → Orders.",

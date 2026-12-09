@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "티켓을 판매하려면 이벤트에서 “Rsvp”와 “Tickets”를 고르는 필드를 “Tickets”로 설정하고 이벤트를 저장하세요. 무료 참가 신청(RSVP)과 티켓은 같은 이벤트에 함께 쓸 수 없습니다.",
   "admin.nothingSaved": "저장된 내용이 없습니다",
   "admin.currencyInvalid": "'{text}'은(는) 통화 코드가 아닙니다(예: KRW, EUR처럼 세 글자로 입력하세요).",
+  "admin.notWholeNumber": "'{field}'에 정수를 입력하세요(입력한 값: {value}).",
   "admin.invoiceNeedsText": "청구서 결제를 하려면 결제 안내(은행 정보와 사용할 참조 번호)가 필요합니다.",
   "admin.cardEnabledLabel": "온라인 결제(카드, TWINT 및 기타 Stripe 결제 수단)",
   "admin.cardEnabledDescription": "끄면 이 이벤트는 청구서 결제만 제공합니다.",

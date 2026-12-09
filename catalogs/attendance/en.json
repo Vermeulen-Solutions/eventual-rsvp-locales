@@ -142,6 +142,8 @@
   "admin.saveFirst": "Save the event first, then set up its registrations here.",
   "admin.panelSaved": "Registration settings saved.",
   "admin.panelNotSaved": "Nothing was saved: fix the questions first.",
+  "admin.notSaved": "Nothing was saved",
+  "admin.wholeNumberNeeded": "“{field}” takes a whole number (0, 1, 2 …), not {value}.",
   "admin.questionsNeedFixing": "The questions need fixing",
   "admin.ticketedTitle": "This event sells tickets",
   "admin.ticketedBody": "Free registration is off for this event: it is managed in the Tickets panel, and purchases are listed under Tickets → Orders.",

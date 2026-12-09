@@ -142,6 +142,8 @@
   "admin.saveFirst": "Sla eerst het evenement op en stel daarna hier de aanmeldingen in.",
   "admin.panelSaved": "Aanmeldingsinstellingen opgeslagen.",
   "admin.panelNotSaved": "Er is niets opgeslagen: verbeter eerst de vragen.",
+  "admin.notSaved": "Er is niets opgeslagen",
+  "admin.wholeNumberNeeded": "\"{field}\" vraagt een geheel getal (0, 1, 2 …), niet {value}.",
   "admin.questionsNeedFixing": "De vragen moeten worden verbeterd",
   "admin.ticketedTitle": "Dit evenement verkoopt tickets",
   "admin.ticketedBody": "Gratis aanmelden staat uit voor dit evenement: het wordt beheerd in het Tickets-paneel, en aankopen staan onder Tickets → Orders.",

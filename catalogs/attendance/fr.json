@@ -142,6 +142,8 @@
   "admin.saveFirst": "Enregistrez d’abord l’événement, puis réglez ses inscriptions ici.",
   "admin.panelSaved": "Réglages d’inscription enregistrés.",
   "admin.panelNotSaved": "Rien n’a été enregistré : corrigez d’abord les questions.",
+  "admin.notSaved": "Rien n’a été enregistré",
+  "admin.wholeNumberNeeded": "« {field} » demande un nombre entier (0, 1, 2…), pas {value}.",
   "admin.questionsNeedFixing": "Les questions sont à corriger",
   "admin.ticketedTitle": "Cet événement vend des billets",
   "admin.ticketedBody": "L’inscription gratuite est désactivée pour cet événement : il se gère dans le panneau Tickets, et les achats figurent sous Tickets → Orders.",

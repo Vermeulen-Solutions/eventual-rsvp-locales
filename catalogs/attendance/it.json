@@ -142,6 +142,8 @@
   "admin.saveFirst": "Salva prima l’evento, poi configura qui le sue iscrizioni.",
   "admin.panelSaved": "Impostazioni delle iscrizioni salvate.",
   "admin.panelNotSaved": "Non è stato salvato nulla: correggi prima le domande.",
+  "admin.notSaved": "Non è stato salvato nulla",
+  "admin.wholeNumberNeeded": "«{field}» richiede un numero intero (0, 1, 2…), non {value}.",
   "admin.questionsNeedFixing": "Le domande vanno corrette",
   "admin.ticketedTitle": "Questo evento vende biglietti",
   "admin.ticketedBody": "L’iscrizione gratuita è disattivata per questo evento: si gestisce nel pannello Tickets, e gli acquisti sono elencati in Tickets → Orders.",

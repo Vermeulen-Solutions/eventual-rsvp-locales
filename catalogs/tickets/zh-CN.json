@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "要售票，请将活动中带有“Rsvp”和“Tickets”选项的字段设为“Tickets”，然后保存活动。免费报名 (RSVP) 和门票不能用于同一活动。",
   "admin.nothingSaved": "未保存任何内容",
   "admin.currencyInvalid": "“{text}”不是货币代码(请使用三个字母,例如 CNY、CHF 或 EUR)。",
+  "admin.notWholeNumber": "请为“{field}”输入整数（您输入的是 {value}）。",
   "admin.invoiceNeedsText": "发票付款需要付款说明(银行信息和需填写的付款附言)。",
   "admin.cardEnabledLabel": "在线支付（银行卡、TWINT 及其他 Stripe 支付方式）",
   "admin.cardEnabledDescription": "关闭后，此活动只提供发票付款。",

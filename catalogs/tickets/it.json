@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Per vendere biglietti, imposta su “Tickets” il campo dell’evento con le scelte “Rsvp” e “Tickets”, poi salva l’evento. Iscrizione gratuita (RSVP) e biglietti non possono essere usati per lo stesso evento.",
   "admin.nothingSaved": "Non è stato salvato nulla",
   "admin.currencyInvalid": "«{text}» non è un codice di valuta (usa tre lettere, ad esempio CHF o EUR).",
+  "admin.notWholeNumber": "Usa un numero intero per «{field}» (hai inserito {value}).",
   "admin.invoiceNeedsText": "Il pagamento con fattura richiede le istruzioni di pagamento (coordinate bancarie e il riferimento da usare).",
   "admin.cardEnabledLabel": "Pagamento online (carta, TWINT e altri metodi Stripe)",
   "admin.cardEnabledDescription": "Disattivalo per offrire solo il pagamento con fattura per questo evento.",

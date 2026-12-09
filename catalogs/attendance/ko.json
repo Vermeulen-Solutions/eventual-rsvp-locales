@@ -142,6 +142,8 @@
   "admin.saveFirst": "먼저 이벤트를 저장한 다음 여기에서 신청을 설정하세요.",
   "admin.panelSaved": "신청 설정을 저장했습니다.",
   "admin.panelNotSaved": "저장된 내용이 없습니다. 먼저 질문을 수정하세요.",
+  "admin.notSaved": "저장된 내용이 없습니다",
+  "admin.wholeNumberNeeded": "'{field}'에는 정수(0, 1, 2 …)만 입력할 수 있습니다. {value}은(는) 사용할 수 없습니다.",
   "admin.questionsNeedFixing": "질문을 수정해야 합니다",
   "admin.ticketedTitle": "이 이벤트는 티켓을 판매합니다",
   "admin.ticketedBody": "이 이벤트는 무료 참가 신청이 꺼져 있습니다. Tickets 패널에서 관리되며 구매 내역은 Tickets → Orders에 있습니다.",

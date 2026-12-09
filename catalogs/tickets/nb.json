@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "For å selge billetter setter du arrangementets felt med valgene «Rsvp» og «Tickets» til «Tickets» og lagrer arrangementet. Gratis påmelding (RSVP) og billetter kan ikke brukes for samme arrangement.",
   "admin.nothingSaved": "Ingenting ble lagret",
   "admin.currencyInvalid": "«{text}» er ikke en valutakode (bruk tre bokstaver, for eksempel NOK, CHF eller EUR).",
+  "admin.notWholeNumber": "Bruk et heltall i «{field}» (du skrev {value}).",
   "admin.invoiceNeedsText": "Betaling med faktura krever betalingsinstruksjoner (bankopplysninger og referansen som skal brukes).",
   "admin.cardEnabledLabel": "Nettbetaling (kort, TWINT og andre Stripe-metoder)",
   "admin.cardEnabledDescription": "Slå av for bare å tilby betaling med faktura for dette arrangementet.",

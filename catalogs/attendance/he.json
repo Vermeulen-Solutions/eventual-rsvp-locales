@@ -142,6 +142,8 @@
   "admin.saveFirst": "שמרו קודם את האירוע, ואז הגדירו כאן את ההרשמות שלו.",
   "admin.panelSaved": "הגדרות ההרשמה נשמרו.",
   "admin.panelNotSaved": "שום דבר לא נשמר: תקנו קודם את השאלות.",
+  "admin.notSaved": "שום דבר לא נשמר",
+  "admin.wholeNumberNeeded": "\"{field}\" מקבל רק מספר שלם (0, 1, 2 …), לא {value}.",
   "admin.questionsNeedFixing": "השאלות דורשות תיקון",
   "admin.ticketedTitle": "האירוע הזה מוכר כרטיסים",
   "admin.ticketedBody": "ההרשמה החינמית כבויה לאירוע הזה: הוא מנוהל בלוח Tickets, והרכישות מופיעות ב-Tickets → Orders.",

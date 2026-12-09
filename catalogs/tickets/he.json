@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "כדי למכור כרטיסים, הגדירו את שדה האירוע עם האפשרויות ״Rsvp״ ו״Tickets״ ל״Tickets״ ושמרו את האירוע. אי אפשר להשתמש בהרשמה חינמית (RSVP) ובכרטיסים לאותו אירוע.",
   "admin.nothingSaved": "שום דבר לא נשמר",
   "admin.currencyInvalid": "\"{text}\" אינו קוד מטבע (השתמשו בשלוש אותיות, למשל ILS, CHF או EUR).",
+  "admin.notWholeNumber": "יש להזין מספר שלם בשדה \"{field}\" (הוזן {value}).",
   "admin.invoiceNeedsText": "תשלום בחשבונית דורש הוראות תשלום (פרטי בנק ואסמכתה לשימוש).",
   "admin.cardEnabledLabel": "תשלום מקוון (כרטיס, TWINT ואמצעי Stripe אחרים)",
   "admin.cardEnabledDescription": "כבו כדי להציע לאירוע הזה תשלום בחשבונית בלבד.",

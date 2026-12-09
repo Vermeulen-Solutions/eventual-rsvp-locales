@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Chcete-li prodávat vstupenky, nastavte pole akce s volbami „Rsvp“ a „Tickets“ na „Tickets“ a akci uložte. Bezplatnou registraci (RSVP) a vstupenky nelze použít pro stejnou akci.",
   "admin.nothingSaved": "Nic nebylo uloženo",
   "admin.currencyInvalid": "„{text}“ není kód měny (použijte tři písmena, například CZK, CHF nebo EUR).",
+  "admin.notWholeNumber": "Do pole „{field}“ zadejte celé číslo (zadáno: {value}).",
   "admin.invoiceNeedsText": "Platba na fakturu potřebuje platební pokyny (bankovní údaje a variabilní symbol či referenci).",
   "admin.cardEnabledLabel": "Online platba (karta, TWINT a další metody Stripe)",
   "admin.cardEnabledDescription": "Vypněte, chcete-li u této akce nabízet jen platbu na fakturu.",

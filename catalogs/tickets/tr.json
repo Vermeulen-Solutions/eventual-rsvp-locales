@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Bilet satmak için etkinliğin “Rsvp” ve “Tickets” seçenekli alanını “Tickets” yapın ve etkinliği kaydedin. Ücretsiz kayıt (RSVP) ve biletler aynı etkinlikte kullanılamaz.",
   "admin.nothingSaved": "Hiçbir şey kaydedilmedi",
   "admin.currencyInvalid": "\"{text}\" bir para birimi kodu değil (üç harf kullanın, örneğin TRY, CHF veya EUR).",
+  "admin.notWholeNumber": "\"{field}\" için tam sayı girin (girdiğiniz: {value}).",
   "admin.invoiceNeedsText": "Faturayla ödeme için ödeme talimatları gerekir (banka bilgileri ve kullanılacak referans).",
   "admin.cardEnabledLabel": "Çevrimiçi ödeme (kart, TWINT ve diğer Stripe yöntemleri)",
   "admin.cardEnabledDescription": "Bu etkinlikte yalnızca faturayla ödeme sunmak için kapatın.",

@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "チケットを販売するには、イベントの「Rsvp」と「Tickets」を選べる項目を「Tickets」にして、イベントを保存してください。無料の参加登録 (RSVP) とチケットは同じイベントでは使えません。",
   "admin.nothingSaved": "保存されませんでした",
   "admin.currencyInvalid": "「{text}」は通貨コードではありません(JPY や EUR など 3 文字で入力してください)。",
+  "admin.notWholeNumber": "「{field}」には整数を入力してください（入力値: {value}）。",
   "admin.invoiceNeedsText": "請求書払いには支払い方法の案内(振込先と使用する参照番号)が必要です。",
   "admin.cardEnabledLabel": "オンライン決済（カード、TWINT などの Stripe 決済）",
   "admin.cardEnabledDescription": "オフにすると、このイベントでは請求書払いのみになります。",

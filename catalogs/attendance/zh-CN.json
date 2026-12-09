@@ -142,6 +142,8 @@
   "admin.saveFirst": "请先保存活动,然后在此设置报名。",
   "admin.panelSaved": "报名设置已保存。",
   "admin.panelNotSaved": "未保存任何内容:请先修正问题。",
+  "admin.notSaved": "未保存任何内容",
+  "admin.wholeNumberNeeded": "“{field}”需要整数（0、1、2…），不能是 {value}。",
   "admin.questionsNeedFixing": "问题需要修正",
   "admin.ticketedTitle": "此活动售卖门票",
   "admin.ticketedBody": "此活动已关闭免费报名：它在 Tickets 面板中管理，购买记录列在 Tickets → Orders 下。",

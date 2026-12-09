@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Pour vendre des billets, réglez sur « Tickets » le champ de l’événement qui propose « Rsvp » et « Tickets », puis enregistrez l’événement. L’inscription gratuite et les billets ne peuvent pas servir pour le même événement.",
   "admin.nothingSaved": "Rien n’a été enregistré",
   "admin.currencyInvalid": "« {text} » n’est pas une devise (trois lettres, par exemple CHF).",
+  "admin.notWholeNumber": "Saisissez un nombre entier pour « {field} » (vous avez saisi {value}).",
   "admin.invoiceNeedsText": "Le paiement par facture exige des instructions de paiement (coordonnées bancaires et référence à indiquer).",
   "admin.cardEnabledLabel": "Paiement en ligne (carte, TWINT et autres moyens Stripe)",
   "admin.cardEnabledDescription": "Désactivez-le pour ne proposer que le paiement sur facture pour cet événement.",

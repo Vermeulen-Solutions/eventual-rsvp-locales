@@ -142,6 +142,8 @@
   "admin.saveFirst": "Speichern Sie zuerst die Veranstaltung und richten Sie dann hier ihre Anmeldungen ein.",
   "admin.panelSaved": "Anmeldeeinstellungen gespeichert.",
   "admin.panelNotSaved": "Nichts wurde gespeichert: Korrigieren Sie zuerst die Fragen.",
+  "admin.notSaved": "Nichts wurde gespeichert",
+  "admin.wholeNumberNeeded": "„{field}“ erwartet eine ganze Zahl (0, 1, 2 …), nicht {value}.",
   "admin.questionsNeedFixing": "Die Fragen müssen korrigiert werden",
   "admin.ticketedTitle": "Diese Veranstaltung verkauft Tickets",
   "admin.ticketedBody": "Die kostenlose Anmeldung ist für diese Veranstaltung ausgeschaltet: Sie wird im Tickets-Bereich verwaltet, und Käufe stehen unter Tickets → Orders.",

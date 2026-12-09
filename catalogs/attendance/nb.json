@@ -142,6 +142,8 @@
   "admin.saveFirst": "Lagre arrangementet først, og sett deretter opp påmeldingene her.",
   "admin.panelSaved": "Påmeldingsinnstillinger lagret.",
   "admin.panelNotSaved": "Ingenting ble lagret: rett spørsmålene først.",
+  "admin.notSaved": "Ingenting ble lagret",
+  "admin.wholeNumberNeeded": "«{field}» må være et heltall (0, 1, 2 …), ikke {value}.",
   "admin.questionsNeedFixing": "Spørsmålene må rettes",
   "admin.ticketedTitle": "Dette arrangementet selger billetter",
   "admin.ticketedBody": "Gratis påmelding er slått av for dette arrangementet: det styres i Tickets-panelet, og kjøp står under Tickets → Orders.",

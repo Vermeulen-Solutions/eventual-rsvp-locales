@@ -142,6 +142,8 @@
   "admin.saveFirst": "Spara evenemanget först och ställ sedan in dess anmälningar här.",
   "admin.panelSaved": "Anmälningsinställningar sparade.",
   "admin.panelNotSaved": "Inget sparades: rätta frågorna först.",
+  "admin.notSaved": "Inget sparades",
+  "admin.wholeNumberNeeded": "”{field}” kräver ett heltal (0, 1, 2 …), inte {value}.",
   "admin.questionsNeedFixing": "Frågorna behöver rättas",
   "admin.ticketedTitle": "Det här evenemanget säljer biljetter",
   "admin.ticketedBody": "Gratis anmälan är avstängd för det här evenemanget: det hanteras i Tickets-panelen, och köp visas under Tickets → Orders.",

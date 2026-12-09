@@ -142,6 +142,8 @@
   "admin.saveFirst": "Najpierw zapisz wydarzenie, a potem skonfiguruj tu jego zapisy.",
   "admin.panelSaved": "Zapisano ustawienia zapisów.",
   "admin.panelNotSaved": "Nic nie zostało zapisane: najpierw popraw pytania.",
+  "admin.notSaved": "Nic nie zostało zapisane",
+  "admin.wholeNumberNeeded": "„{field}” przyjmuje liczbę całkowitą (0, 1, 2 …), a nie {value}.",
   "admin.questionsNeedFixing": "Pytania wymagają poprawy",
   "admin.ticketedTitle": "To wydarzenie sprzedaje bilety",
   "admin.ticketedBody": "Bezpłatna rejestracja jest wyłączona dla tego wydarzenia: zarządza się nim w panelu Tickets, a zakupy są widoczne w Tickets → Orders.",

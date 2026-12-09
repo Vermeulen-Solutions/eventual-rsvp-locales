@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "لبيع التذاكر، اضبط حقل الفعالية ذا الخيارين «Rsvp» و«Tickets» على «Tickets» ثم احفظ الفعالية. لا يمكن استخدام التسجيل المجاني (RSVP) والتذاكر للفعالية نفسها.",
   "admin.nothingSaved": "لم يُحفظ شيء",
   "admin.currencyInvalid": "«{text}» ليس رمز عملة (استخدم ثلاثة أحرف، مثل SAR أو CHF أو EUR).",
+  "admin.notWholeNumber": "أدخل عددًا صحيحًا في «{field}» (أدخلت {value}).",
   "admin.invoiceNeedsText": "يحتاج الدفع بالفاتورة إلى تعليمات الدفع (البيانات المصرفية والمرجع المطلوب استخدامه).",
   "admin.cardEnabledLabel": "الدفع عبر الإنترنت (البطاقة وTWINT وطرق Stripe الأخرى)",
   "admin.cardEnabledDescription": "أوقفه لتقديم الدفع بالفاتورة فقط لهذه الفعالية.",

@@ -142,6 +142,8 @@
   "admin.saveFirst": "Önce etkinliği kaydedin, ardından kayıtlarını burada ayarlayın.",
   "admin.panelSaved": "Kayıt ayarları kaydedildi.",
   "admin.panelNotSaved": "Hiçbir şey kaydedilmedi: önce soruları düzeltin.",
+  "admin.notSaved": "Hiçbir şey kaydedilmedi",
+  "admin.wholeNumberNeeded": "\"{field}\" tam sayı olmalıdır (0, 1, 2 …), {value} olamaz.",
   "admin.questionsNeedFixing": "Soruların düzeltilmesi gerekiyor",
   "admin.ticketedTitle": "Bu etkinlik bilet satıyor",
   "admin.ticketedBody": "Bu etkinlik için ücretsiz kayıt kapalı: Tickets panelinden yönetilir ve satın almalar Tickets → Orders altında listelenir.",

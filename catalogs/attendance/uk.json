@@ -142,6 +142,8 @@
   "admin.saveFirst": "Спершу збережіть подію, потім налаштуйте тут її реєстрацію.",
   "admin.panelSaved": "Налаштування реєстрації збережено.",
   "admin.panelNotSaved": "Нічого не збережено: спершу виправте запитання.",
+  "admin.notSaved": "Нічого не збережено",
+  "admin.wholeNumberNeeded": "«{field}» приймає лише ціле число (0, 1, 2 …), а не {value}.",
   "admin.questionsNeedFixing": "Запитання потребують виправлення",
   "admin.ticketedTitle": "Ця подія продає квитки",
   "admin.ticketedBody": "Безкоштовну реєстрацію для цієї події вимкнено: нею керують на панелі Tickets, а покупки показано в Tickets → Orders.",

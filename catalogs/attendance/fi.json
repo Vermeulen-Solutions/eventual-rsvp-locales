@@ -142,6 +142,8 @@
   "admin.saveFirst": "Tallenna tapahtuma ensin ja määritä sitten sen ilmoittautumiset täällä.",
   "admin.panelSaved": "Ilmoittautumisasetukset tallennettu.",
   "admin.panelNotSaved": "Mitään ei tallennettu: korjaa ensin kysymykset.",
+  "admin.notSaved": "Mitään ei tallennettu",
+  "admin.wholeNumberNeeded": "”{field}” vaatii kokonaisluvun (0, 1, 2 …), ei {value}.",
   "admin.questionsNeedFixing": "Kysymykset on korjattava",
   "admin.ticketedTitle": "Tämä tapahtuma myy lippuja",
   "admin.ticketedBody": "Maksuton ilmoittautuminen on pois päältä tässä tapahtumassa: sitä hallitaan Tickets-paneelissa, ja ostot näkyvät kohdassa Tickets → Orders.",

@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "För att sälja biljetter ställer du evenemangets fält med valen ”Rsvp” och ”Tickets” på ”Tickets” och sparar evenemanget. Gratis anmälan (RSVP) och biljetter kan inte användas för samma evenemang.",
   "admin.nothingSaved": "Inget sparades",
   "admin.currencyInvalid": "”{text}” är ingen valutakod (använd tre bokstäver, till exempel SEK, CHF eller EUR).",
+  "admin.notWholeNumber": "Ange ett heltal i ”{field}” (du angav {value}).",
   "admin.invoiceNeedsText": "Betalning mot faktura kräver betalningsinstruktioner (bankuppgifter och vilken referens som ska användas).",
   "admin.cardEnabledLabel": "Onlinebetalning (kort, TWINT och andra Stripe-metoder)",
   "admin.cardEnabledDescription": "Stäng av för att bara erbjuda betalning mot faktura för det här evenemanget.",

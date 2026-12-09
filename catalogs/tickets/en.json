@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "To sell tickets, set the event's field with the choices “Rsvp” and “Tickets” to “Tickets”, then save the event. Free registration (RSVP) and tickets can't both be used for the same event.",
   "admin.nothingSaved": "Nothing was saved",
   "admin.currencyInvalid": "\"{text}\" isn't a currency code (use three letters, for example CHF or EUR).",
+  "admin.notWholeNumber": "Use a whole number for “{field}” (you entered {value}).",
   "admin.invoiceNeedsText": "Pay by invoice needs payment instructions (bank details and the reference to use).",
   "admin.settingsSaved": "Ticket settings saved.",
   "admin.tiersNeedFixing": "Ticket tiers need fixing",

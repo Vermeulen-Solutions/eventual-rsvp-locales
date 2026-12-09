@@ -142,6 +142,8 @@
   "admin.saveFirst": "Nejprve akci uložte, pak tu nastavte její registrace.",
   "admin.panelSaved": "Nastavení registrací uloženo.",
   "admin.panelNotSaved": "Nic nebylo uloženo: nejprve opravte otázky.",
+  "admin.notSaved": "Nic nebylo uloženo",
+  "admin.wholeNumberNeeded": "„{field}“ vyžaduje celé číslo (0, 1, 2 …), ne {value}.",
   "admin.questionsNeedFixing": "Otázky je třeba opravit",
   "admin.ticketedTitle": "Tato akce prodává vstupenky",
   "admin.ticketedBody": "Bezplatná registrace je pro tuto akci vypnutá: spravuje se v panelu Tickets a nákupy najdete v Tickets → Orders.",

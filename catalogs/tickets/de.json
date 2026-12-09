@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "Um Tickets zu verkaufen, stellen Sie das Feld der Veranstaltung mit den Optionen „Rsvp“ und „Tickets“ auf „Tickets“ und speichern Sie die Veranstaltung. Kostenlose Anmeldung (RSVP) und Tickets können nicht für dieselbe Veranstaltung genutzt werden.",
   "admin.nothingSaved": "Nichts wurde gespeichert",
   "admin.currencyInvalid": "„{text}“ ist kein Währungscode (verwenden Sie drei Buchstaben, zum Beispiel CHF oder EUR).",
+  "admin.notWholeNumber": "Geben Sie für „{field}“ eine ganze Zahl ein (eingegeben: {value}).",
   "admin.invoiceNeedsText": "Zahlung per Rechnung braucht Zahlungsanweisungen (Bankverbindung und die zu verwendende Referenz).",
   "admin.cardEnabledLabel": "Online-Zahlung (Karte, TWINT und andere Stripe-Zahlungsarten)",
   "admin.cardEnabledDescription": "Ausschalten, um für diese Veranstaltung nur die Zahlung auf Rechnung anzubieten.",

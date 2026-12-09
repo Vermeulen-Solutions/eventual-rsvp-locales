@@ -96,6 +96,7 @@
   "admin.noTicketsBody": "For at sælge billetter skal du sætte arrangementets felt med valgene “Rsvp” og “Tickets” til “Tickets” og gemme arrangementet. Gratis tilmelding (RSVP) og billetter kan ikke bruges til samme arrangement.",
   "admin.nothingSaved": "Intet blev gemt",
   "admin.currencyInvalid": "\"{text}\" er ikke en valutakode (brug tre bogstaver, for eksempel DKK, CHF eller EUR).",
+  "admin.notWholeNumber": "Brug et helt tal i \"{field}\" (du skrev {value}).",
   "admin.invoiceNeedsText": "Betaling via faktura kræver betalingsinstruktioner (bankoplysninger og den reference, der skal bruges).",
   "admin.cardEnabledLabel": "Onlinebetaling (kort, TWINT og andre Stripe-metoder)",
   "admin.cardEnabledDescription": "Slå det fra for kun at tilbyde betaling via faktura til dette arrangement.",

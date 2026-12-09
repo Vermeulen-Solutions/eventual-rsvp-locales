@@ -142,6 +142,8 @@
   "admin.saveFirst": "まずイベントを保存してから、ここで申し込みを設定してください。",
   "admin.panelSaved": "申し込みの設定を保存しました。",
   "admin.panelNotSaved": "保存されませんでした。先に質問を修正してください。",
+  "admin.notSaved": "保存されませんでした",
+  "admin.wholeNumberNeeded": "「{field}」には整数（0、1、2…）を入力してください。{value} は使えません。",
   "admin.questionsNeedFixing": "質問を修正する必要があります",
   "admin.ticketedTitle": "このイベントはチケットを販売しています",
   "admin.ticketedBody": "このイベントでは無料の参加登録はオフです。Tickets パネルで管理され、購入は Tickets → Orders に表示されます。",
